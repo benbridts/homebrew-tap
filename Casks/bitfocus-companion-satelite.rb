@@ -25,7 +25,7 @@ cask "bitfocus-companion-satelite" do
     end
   end
 
-  depends_on :macos
+  depends_on macos: ">= :ventura"
 
   app "Companion Satellite.app"
 end

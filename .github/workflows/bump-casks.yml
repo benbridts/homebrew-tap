@@ -19,6 +19,7 @@ jobs:
       - name: Tap this repository
         run: |
           brew tap "${GITHUB_REPOSITORY/homebrew-/}"
+          brew trust --tap "${GITHUB_REPOSITORY/homebrew-/}"
           echo "TAP_DIR=$(brew --repository "${GITHUB_REPOSITORY/homebrew-/}")" >> "$GITHUB_ENV"
 
       - name: Configure git
