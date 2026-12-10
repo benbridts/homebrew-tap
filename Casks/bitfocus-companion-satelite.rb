@@ -1,9 +1,9 @@
 cask "bitfocus-companion-satelite" do
   arch arm: "arm64", intel: "x64"
 
-  version "3.7.0,787-1514040"
-  sha256 arm:   "6bfd233358e4311c3b19d7c13f45fab22b11e185f87b36bcbad1ce57732e74e8",
-         intel: "effa26cfee6c53878db6d14dd6c0c6b21d30d8b05730bd75bc57ce7309388203"
+  version "3.9.0,817-a055972"
+  sha256 arm:   "8a8fab295ea14491ca09921741f579e798b59b2db86f3d36515bfec0846fc032",
+         intel: "dc266abbaf39069e799a69e1fe89703d9e8aae997ceb0b766ee885f7b937bec2"
 
   url "https://cf-pub.bitfocus.io/companion/companion-satellite/companion-satellite-#{arch}-#{version.csv.second}.dmg"
   name "Companion Satellite"
@@ -25,7 +25,7 @@ cask "bitfocus-companion-satelite" do
     end
   end
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "Companion Satellite.app"
 end
