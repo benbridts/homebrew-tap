@@ -1,6 +1,6 @@
 cask "credential-daemon" do
-  version "0.3.0"
-  sha256 "2342f2d2debac31b12a488d619afd9e6b195b9d73f52ceee96ef53e033f8d367"
+  version "0.4.0"
+  sha256 "8803f396ec6ea51f265293ac45852592d2764e200639fb9e1918db7a11a2c4a3"
 
   url "https://github.com/aws/credential-daemon/releases/download/v#{version}/credsd-macos-aarch64.pkg"
   name "AWS Credential Daemon"
