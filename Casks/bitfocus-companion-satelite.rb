@@ -1,9 +1,9 @@
 cask "bitfocus-companion-satelite" do
   arch arm: "arm64", intel: "x64"
 
-  version "3.9.0,817-a055972"
-  sha256 arm:   "8a8fab295ea14491ca09921741f579e798b59b2db86f3d36515bfec0846fc032",
-         intel: "dc266abbaf39069e799a69e1fe89703d9e8aae997ceb0b766ee885f7b937bec2"
+  version "3.10.0,840-153e423"
+  sha256 arm:   "145d1b051bd7aebddd1595017b3ac0236f72367fd7f1d91395a9e706ef351c0d",
+         intel: "92b9685d966c2967c97afc7f642a4458a741bc8fa30124a5bae08a8eaffb196b"
 
   url "https://cf-pub.bitfocus.io/companion/companion-satellite/companion-satellite-#{arch}-#{version.csv.second}.dmg"
   name "Companion Satellite"
